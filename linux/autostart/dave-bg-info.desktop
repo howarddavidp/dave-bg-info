@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Dave BG Info
+Comment=Bake and apply a color-coded host identity wallpaper at login (then exit)
+Exec=sh -c "exec \"\$HOME/.local/bin/dave-bg-info\" --apply"
+X-GNOME-Autostart-enabled=true
+X-GNOME-Autostart-Phase=Application
+OnlyShowIn=XFCE;GNOME;KDE;X-Cinnamon;MATE;LXQt;
+StartupNotify=false
+Terminal=false
+Categories=Utility;

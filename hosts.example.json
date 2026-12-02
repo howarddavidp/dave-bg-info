@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "project": "Dave BG Info",
+  "defaults": {
+    "text_color": "auto",
+    "label_color": "#E6EEF8",
+    "meta_color": "#D2DCE8",
+    "font_family_pref": [
+      "DejaVu Sans",
+      "Ubuntu",
+      "Liberation Sans"
+    ],
+    "image_style_xfce": 5,
+    "picture_options": "zoom",
+    "width": 1920,
+    "height": 1080,
+    "timezone": "America/New_York",
+    "preferred_text_color": "#FFFFFF",
+    "dark_text_color": "#111111"
+  },
+  "hosts": [
+    {
+      "id": "workstation-1",
+      "match_hostnames": [
+        "workstation-1"
+      ],
+      "role": "Primary Workstation",
+      "color": "#1565C0",
+      "color_name": "Vivid Royal Blue",
+      "example_lan_ipv4": "192.0.2.10",
+      "example_tailscale_ipv4": "100.64.0.10"
+    },
+    {
+      "id": "workstation-2",
+      "match_hostnames": [
+        "workstation-2"
+      ],
+      "role": "Build Host",
+      "color": "#2E7D32",
+      "color_name": "Vivid Emerald Green",
+      "example_lan_ipv4": "192.0.2.20",
+      "example_tailscale_ipv4": "100.64.0.20"
+    },
+    {
+      "id": "workstation-3",
+      "match_hostnames": [
+        "workstation-3"
+      ],
+      "role": "Workstation",
+      "color": "#C62828",
+      "color_name": "Vivid Crimson Red",
+      "example_lan_ipv4": "192.0.2.30",
+      "example_tailscale_ipv4": "100.64.0.30"
+    },
+    {
+      "id": "lab-vm-1",
+      "match_hostnames": [
+        "lab-vm-1"
+      ],
+      "role": "Headless Lab VM",
+      "color": "#6A1B9A",
+      "color_name": "Vivid Purple",
+      "example_lan_ipv4": "192.0.2.40",
+      "example_tailscale_ipv4": "100.64.0.40"
+    },
+    {
+      "id": "lab-vm-2",
+      "match_hostnames": [
+        "lab-vm-2"
+      ],
+      "role": "Headless Lab VM",
+      "color": "#00838F",
+      "color_name": "Vivid Teal",
+      "example_lan_ipv4": "192.0.2.50",
+      "example_tailscale_ipv4": "100.64.0.50"
+    }
+  ],
+  "fallback": {
+    "id": "default",
+    "role": "Unlisted Linux host",
+    "color": null,
+    "color_name": "Deterministic from fallback palette"
+  },
+  "fallback_palette": [
+    {
+      "color": "#D84315",
+      "color_name": "Burnt Orange"
+    },
+    {
+      "color": "#283593",
+      "color_name": "Indigo"
+    },
+    {
+      "color": "#AD1457",
+      "color_name": "Magenta"
+    },
+    {
+      "color": "#0277BD",
+      "color_name": "Cyan"
+    },
+    {
+      "color": "#558B2F",
+      "color_name": "Olive"
+    }
+  ]
+}

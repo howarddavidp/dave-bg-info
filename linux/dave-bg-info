@@ -1,0 +1,4 @@
+#!/bin/sh
+# Manual refresh / login hook wrapper. Bake-and-exit. No daemon.
+ROOT="$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)"
+exec python3 "$ROOT/scripts/dave-bg-info.py" "$@"

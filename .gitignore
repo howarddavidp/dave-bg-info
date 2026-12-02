@@ -1,0 +1,11 @@
+# Local per-machine config (copy from hosts.example.json)
+hosts.json
+
+# Python
+__pycache__/
+*.pyc
+*.py[cod]
+*.pyo
+
+# OS
+.DS_Store
