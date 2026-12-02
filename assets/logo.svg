@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Dave BG Info">
+  <rect width="256" height="256" rx="48" fill="#1565c0"/>
+  <rect x="48" y="62" width="160" height="108" rx="12" fill="#fff"/>
+  <rect x="58" y="72" width="140" height="88" rx="6" fill="#c62828"/>
+  <rect x="82" y="94" width="92" height="12" rx="6" fill="#fff"/>
+  <rect x="98" y="116" width="60" height="8" rx="4" fill="#fff" fill-opacity="0.85"/>
+  <rect x="90" y="132" width="76" height="8" rx="4" fill="#fff" fill-opacity="0.85"/>
+  <path d="M128 170 V190 M96 192 H160" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,31 @@
+{
+  "name": "dave-bg-info",
+  "displayName": "Dave BG Info",
+  "version": "1.0.0",
+  "description": "BGInfo-style color-coded identity wallpapers for Linux desktops: a big centered stamp with hostname, role, user, Tailscale IP, LAN IP, a static login-time uptime snapshot, and OS. Auto-detects XFCE, GNOME, KDE Plasma, Cinnamon, MATE, or LXQt. Bake-and-exit at login, no resident process.",
+  "author": {
+    "name": "David Howard (Dave'O)"
+  },
+  "homepage": "https://github.com/howarddavidp/dave-bg-info",
+  "repository": "https://github.com/howarddavidp/dave-bg-info",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "bginfo",
+    "wallpaper",
+    "linux",
+    "desktop",
+    "identity",
+    "xfce",
+    "chrome-remote-desktop",
+    "tailscale"
+  ],
+  "category": "productivity",
+  "tags": [
+    "linux",
+    "wallpaper",
+    "bginfo",
+    "sysadmin"
+  ],
+  "skills": "./skills/"
+}

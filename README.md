@@ -69,10 +69,20 @@ share a swatch.
 
 ![Palette preview](samples/palette-preview.png)
 
+## Install as a Grok Bot plugin
+
+Add `https://github.com/howarddavidp/dave-bg-info` as a plugin in Grok Bot (or any client that loads
+`.cursor-plugin/plugin.json` plugins), then tell your bot: *"Set up Dave BG Info."* It previews first
+(`--render-only`, `--dry-run`) and will not change a wallpaper until you approve.
+
 ## Quick start
 
 Requires **Python 3** and **Pillow** (`sudo apt-get install -y python3-pil`).
 DejaVu Sans, Ubuntu, or Liberation Sans will be used when present.
+
+```bash
+git clone https://github.com/howarddavidp/dave-bg-info.git && cd dave-bg-info
+```
 
 ```bash
 # From a clone of this tree
@@ -148,7 +158,9 @@ rather than forced.
 dave-bg-info-public/
   LICENSE
   README.md
-  SKILL.md
+  .cursor-plugin/plugin.json      # Grok Bot plugin manifest
+  assets/logo.svg
+  skills/dave-bg-info/SKILL.md    # agent skill
   install.sh
   hosts.example.json              # copy to hosts.json and customize
   .gitignore                      # ignores local hosts.json
